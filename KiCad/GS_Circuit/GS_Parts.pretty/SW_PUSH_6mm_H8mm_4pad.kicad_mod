@@ -1,0 +1,85 @@
+(footprint "SW_PUSH_6mm_H8mm_4pad"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Tactile push button 6x6mm, H=8mm. Copy of Button_Switch_THT:SW_PUSH_6mm_H8mm with distinct pad numbers 1-4 for the SW_Push_Dual symbol (1+3 and 2+4 are internally shorted)")
+  (tags "tact sw push 6mm 4pad")
+
+  (property "Reference" "REF**" (at 3.25 -2.5 0)
+    (layer "F.SilkS")
+    (uuid "41d7f669-ca03-4970-a3a5-8eedb1510358")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "SW_PUSH_6mm_H8mm_4pad" (at 3.25 7 0)
+    (layer "F.Fab")
+    (uuid "e6686e7d-eac0-4932-93b6-d16ecf945eba")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "bed35c22-9068-4bcb-9dc3-840fd3f32f7c")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -1.5 -1.5)
+    (end 8 6)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "5a692963-33a2-437c-9c22-ee5dd41cbabf")
+  )
+
+  (fp_rect
+    (start 0.25 -0.75)
+    (end 6.25 5.25)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "868a31b6-c7c5-4745-b724-4d49743927ba")
+  )
+
+  (pad "1" thru_hole circle
+    (at 0 0)
+    (size 2 2)
+    (drill 1.1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "8608129b-226b-4294-9e94-b9e458ca2181")
+  )
+
+  (pad "2" thru_hole circle
+    (at 6.5 0)
+    (size 2 2)
+    (drill 1.1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "dd53de59-b6ad-42f1-8ea5-a88dc8698f97")
+  )
+
+  (pad "3" thru_hole circle
+    (at 0 4.5)
+    (size 2 2)
+    (drill 1.1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "24a4d94c-8290-4776-a01a-b7cfac4c7726")
+  )
+
+  (pad "4" thru_hole circle
+    (at 6.5 4.5)
+    (size 2 2)
+    (drill 1.1)
+    (layers "*.Cu" "*.Mask")
+    (uuid "2ed5e8fb-f222-47ae-a5e6-a42ac173ce14")
+  )
+	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H9.5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

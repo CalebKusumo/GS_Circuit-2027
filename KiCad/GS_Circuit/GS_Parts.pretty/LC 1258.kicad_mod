@@ -355,4 +355,15 @@
 		(uuid "337e4e57-a04f-4c15-807c-b0edae64c979")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/LC1258EENP.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
 )
